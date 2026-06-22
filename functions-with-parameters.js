@@ -17,6 +17,12 @@ console.log(result);
 // greeter("Jan") geeft "Hoi Jan!"
 // greeter("Kees") geeft "Hoi Kees!"
 
+function greeter(name) {
+  return "Hoi " + name;
+}
+
+greeter("Jan");
+greeter("Kees");
 
 
 /* Opdracht 2 */
@@ -25,8 +31,13 @@ console.log(result);
 // minutesToSeconds(1) geeft 60
 // minutesToSeconds(3) geeft 180
 // minutesToSeconds(23) geeft 1380
+function minitesToSeconds(min) {
+  return min / 60;
+}
 
-
+console.log(minitesToSeconds(60));
+console.log(minitesToSeconds(180));
+console.log(minitesToSeconds(1380));
 
 /* Opdracht 3 */
 // Schrijf een functie genaamd merge, die twee strings verwacht en deze aan elkaar geplakt teruggeeft.
@@ -34,7 +45,12 @@ console.log(result);
 // ---- Verwachte uitkomsten:
 // merge("abra", "cadabra") geeft "abracadabra"
 // merge("zoet", "sappig") geeft "zoetsappig"
+function merge(firstWord, secondWord) {
+  return firstWord.concat(secondWord);
+}
 
+console.log(merge("abra", "cadabra"));
+console.log(merge("zoet", "sappig"));
 
 
 
@@ -43,7 +59,13 @@ console.log(result);
 // ---- Verwachte uitkomsten:
 // calculateDogYears(6) geeft "Jouw hond is 42 jaar oud in mensenjaren."
 // calculateDogYears(2) geeft "Jouw hond is 14 jaar oud in mensenjaren."
+function calculatorDogYears( dogYears) {
+  const humanYears = 7;
+  return  dogYears *  humanYears;
+}
 
+console.log(calculatorDogYears(6));
+console.log(calculatorDogYears(2));
 
 
 /* Opdracht 5 */
@@ -53,6 +75,13 @@ console.log(result);
 // wrapper("bril", "*") geeft "*bril*"
 // wrapper("beep", "_") geeft "_beep_"
 // wrapper("kaas", "Q") geeft "QkaasQ"
+function wrapper(word, char) {
+  return `${char}${word}${char}`;
+}
+
+console.log(wrapper("bril", "*"));
+console.log(wrapper("beep", "_"));
+console.log(wrapper("kaas", "Q"));
 
 
 
@@ -62,4 +91,8 @@ console.log(result);
 // createDetailString({ firstName: 'Jan', lastName: 'Jansen', profession: 'docent'}) geeft "Het beroep vam Jan Jansen is docent."
 // createDetailString({ firstName: 'Kees', lastName: 'Klaasen', profession: 'brandweerman'}) geeft "Het beroep vam Kees Klaasen is brandweerman."
 
-
+function createDetailString({ firstName, lastName, profession }) {
+  return `Het beroep van ${firstName} ${lastName} is ${profession}.`;
+}
+console.log(createDetailString({ firstName: 'Jan', lastName: 'Jansen', profession: 'docent'}));
+console.log(createDetailString({ firstName: 'Kees', lastName: 'Klaasen', profession: 'brandweerman'}));
